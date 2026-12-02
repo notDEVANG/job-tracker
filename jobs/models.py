@@ -5,7 +5,7 @@ class Job(models.Model):
 
     STATUS_CHOICES = [
         ('APPLIED', 'Applied'),
-        ('INTERVIEWED', 'Interview'),
+        ('INTERVIEW', 'Interview'),
         ('REJECTED', 'Rejected'),
         ('OFFER', 'Offer'),
     ]
